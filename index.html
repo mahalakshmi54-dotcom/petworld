@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet World</title>
+    <link rel="stylesheet" href="web.css">
+</head>
+<body>
+
+<header>
+    <h1>🐾 PET WORLD</h1>
+    <p>Your Favourite Pet Shopping Website</p>
+</header>
+
+<nav>
+    <button onclick="showPage('home')">Home</button>
+    <button onclick="showPage('dogs')">Dogs</button>
+    <button onclick="showPage('cats')">Cats</button>
+    <button onclick="showPage('birds')">Birds</button>
+    <button onclick="showPage('food')">Pet Food</button>
+    <button onclick="showPage('cart')">Cart 🛒</button>
+    <button onclick="showPage('Delivery')">Delivery</button>
+</nav>
+
+<!-- HOME PAGE -->
+<section id="home" class="page">
+    <h2>Welcome to Pet World 🐶</h2>
+    <p>Everything your lovely pets need!</p>
+
+    <img class="banner"
+    src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=1200"
+    alt="Pets">
+</section>
+
+<!-- DOGS PAGE -->
+<section id="dogs" class="page">
+    <h2>🐕 Dog Products</h2>
+    <div id="dogsProducts" class="products"></div>
+    <button onclick="showPage('home')">Back</button>
+    <button onclick="showPage('cats')">Next →</button>
+</section>
+
+<!-- CATS PAGE -->
+<section id="cats" class="page">
+    <h2>🐈 Cat Products</h2>
+    <div id="catsProducts" class="products"></div>
+    <button onclick="showPage('dogs')">← Back</button>
+    <button onclick="showPage('birds')">Next →</button>
+</section>
+
+<!-- BIRDS PAGE -->
+<section id="birds" class="page">
+    <h2>🦜 Bird Products</h2>
+    <div id="birdsProducts" class="products"></div>
+    <button onclick="showPage('cats')">← Back</button>
+    <button onclick="showPage('food')">Next →</button>
+</section>
+
+<!-- PET FOOD PAGE -->
+<section id="food" class="page">
+    <h2>🥣 Pet Food</h2>
+    <div id="foodProducts" class="products"></div>
+    <button onclick="showPage('birds')">← Back</button>
+    <button onclick="showPage('cart')">Go to Cart →</button>
+</section>
+
+<!-- CART PAGE -->
+<section id="cart" class="page">
+    <h2>🛒 My Cart</h2>
+    <div id="cartItems"></div>
+
+    <h3>Total Amount: ₹<span id="total">0</span></h3>
+
+    <button onclick="clearCart()">Clear Cart</button>
+    <button onclick="checkout()">Place Order</button>
+    <button onclick="showPage('home')">Continue Shopping</button>
+</section>
+
+<!-- DELIVERY ADDRESS PAGE -->
+<section id="address" class="page">
+    <h2>📍 Delivery Address</h2>
+
+    <form id="addressForm">
+        <label>Full Name</label>
+        <input type="text" id="customerName"
+        placeholder="Enter your name" required>
+
+        <label>Phone Number</label>
+        <input type="tel" id="phone"
+        placeholder="Enter 10 digit phone number"
+        pattern="[0-9]{10}" maxlength="10" required>
+
+        <label>House Address</label>
+        <textarea id="house"
+        placeholder="Enter house address" required></textarea>
+
+        <label>City</label>
+        <input type="text" id="city"
+        placeholder="Enter city" required>
+
+        <label>State</label>
+        <input type="text" id="state"
+        placeholder="Enter state" required>
+
+        <label>PIN Code</label>
+        <input type="text" id="pincode"
+        placeholder="Enter 6 digit PIN code"
+        pattern="[0-9]{6}" maxlength="6" required>
+
+        <button type="submit">Submit Address</button>
+    </form>
+</section>
+
+
+<!-- SUCCESS PAGE -->
+<section id="success" class="page">
+    <h2>🎉 Thank You!</h2>
+    <p>Your order has been placed successfully.</p>
+    <button onclick="showPage('home')">Go Home</button>
+</section>
+
+<footer>
+    <p>© 2026 Pet World | Love Your Pets ❤️</p>
+</footer>
+
+<script src="web.js"></script>
+</body>
+</html>
+
